@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Business – Look Professional in 5 Minutes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #25D366;
+      --green-dark: #128C7E;
+      --green-deep: #075E54;
+      --white: #ffffff;
+      --off-white: #f5f7f5;
+      --text: #1a1a1a;
+      --muted: #555;
+      --border: #e0e0e0;
+      --max: 480px;
+    }
+
+    body {
+      font-family: 'Noto Sans', sans-serif;
+      font-size: 16px;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ───── NAVBAR ───── */
+    nav {
+      background: var(--green-deep);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    nav .logo-icon {
+      width: 28px; height: 28px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    nav .logo-icon svg { width: 16px; height: 16px; fill: white; }
+    nav span {
+      font-family: 'Sora', sans-serif;
+      font-weight: 700;
+      color: white;
+      font-size: 15px;
+      letter-spacing: 0.3px;
+    }
+
+    /* ───── HERO ───── */
+    .hero {
+      background: linear-gradient(160deg, var(--green-deep) 0%, var(--green-dark) 100%);
+      color: white;
+      padding: 48px 20px 52px;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: white;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      border-radius: 100px;
+      padding: 5px 14px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Sora', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 16px;
+      letter-spacing: -0.3px;
+    }
+    .hero h1 span { color: var(--green); }
+    .hero p {
+      font-size: 15px;
+      color: rgba(255,255,255,0.85);
+      max-width: 360px;
+      margin: 0 auto 28px;
+    }
+    .btn-primary {
+      display: block;
+      background: var(--green);
+      color: white;
+      font-family: 'Sora', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      text-align: center;
+      padding: 16px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      max-width: var(--max);
+      letter-spacing: 0.2px;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: #1ebe5a; }
+    .hero-note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.6);
+    }
+
+    /* ───── PROBLEM + VALUE ───── */
+    .problem {
+      background: var(--off-white);
+      padding: 44px 20px;
+    }
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      margin-bottom: 10px;
+    }
+    .problem h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+    .problem p {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .pain-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pain-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text);
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .pain-list li .icon {
+      font-size: 18px;
+      flex-shrink: 0;
+      line-height: 1;
+      margin-top: 1px;
+    }
+    .value-bridge {
+      margin-top: 24px;
+      background: var(--green-deep);
+      color: white;
+      border-radius: 12px;
+      padding: 18px 16px;
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .value-bridge strong { color: var(--green); }
+
+    /* ───── BENEFITS ───── */
+    .benefits {
+      padding: 44px 20px;
+    }
+    .benefits h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+    .benefits .sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    .benefit-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .benefit-card {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 16px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .benefit-card .card-icon {
+      width: 44px; height: 44px;
+      background: #e8f8f0;
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .benefit-card h3 {
+      font-family: 'Sora', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+    .benefit-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ───── TRUST ───── */
+    .trust {
+      background: var(--off-white);
+      padding: 44px 20px;
+    }
+    .trust h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .trust .sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .trust-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .stat-box {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 12px;
+      text-align: center;
+    }
+    .stat-box .stat-num {
+      font-family: 'Sora', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--green-dark);
+      display: block;
+    }
+    .stat-box .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+    .testimonial {
+      background: white;
+      border-left: 4px solid var(--green);
+      border-radius: 0 12px 12px 0;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    .testimonial p {
+      font-size: 14px;
+      color: var(--text);
+      font-style: italic;
+      margin-bottom: 8px;
+    }
+    .testimonial .who {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .badge {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .badge .dot { width: 8px; height: 8px; background: var(--green); border-radius: 50%; }
+
+    /* ───── PRIMARY CTA ───── */
+    .cta-section {
+      background: linear-gradient(160deg, var(--green-deep) 0%, var(--green-dark) 100%);
+      padding: 48px 20px;
+      text-align: center;
+      color: white;
+    }
+    .cta-section h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+    .cta-section p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 28px;
+    }
+    .steps-mini {
+      list-style: none;
+      text-align: left;
+      max-width: 320px;
+      margin: 0 auto 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .steps-mini li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: rgba(255,255,255,0.9);
+    }
+    .steps-mini li .step-num {
+      width: 24px; height: 24px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* ───── FAQ ───── */
+    .faq {
+      padding: 44px 20px;
+    }
+    .faq h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    .faq-item:first-of-type { border-top: 1px solid var(--border); }
+    .faq-q {
+      font-family: 'Sora', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      width: 100%;
+      text-align: left;
+      padding: 0;
+    }
+    .faq-q .chevron {
+      font-size: 18px;
+      color: var(--green-dark);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+    .faq-q.open .chevron { transform: rotate(180deg); }
+    .faq-a {
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 10px;
+      line-height: 1.6;
+      display: none;
+    }
+    .faq-a.visible { display: block; }
+
+    /* ───── FINAL CTA ───── */
+    .final-cta {
+      background: var(--off-white);
+      padding: 44px 20px;
+      text-align: center;
+    }
+    .final-cta h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .final-cta p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    /* ───── THINKING SECTION ───── */
+    .thinking {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: 44px 20px;
+    }
+    .thinking h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 24px;
+      border-bottom: 1px solid #333;
+      padding-bottom: 14px;
+    }
+    .thinking-item {
+      margin-bottom: 22px;
+    }
+    .thinking-item .q {
+      font-size: 12px;
+      font-weight: 700;
+      color: #999;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+    .thinking-item p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    /* ───── FOOTER ───── */
+    footer {
+      background: #111;
+      padding: 24px 20px;
+      text-align: center;
+    }
+    footer p {
+      font-size: 12px;
+      color: #555;
+      line-height: 1.6;
+    }
+    footer a { color: #777; text-decoration: none; }
+    footer a:hover { color: #aaa; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413A11.824 11.824 0 0012.05 0zm0 21.785a9.858 9.858 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.861 9.861 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884z"/></svg>
+    </div>
+    <span>WhatsApp Business</span>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">Free · No Credit Card Needed</div>
+    <h1>Look <span>Professional</span> on WhatsApp in 5 Minutes</h1>
+    <p>Stop mixing personal and business chats. Set up your free WhatsApp Business profile and let it handle replies, even while you sleep.</p>
+    <a href="https://www.whatsapp.com/business/" target="_blank" class="btn-primary">Get WhatsApp Business Free →</a>
+    <p class="hero-note">100% free · Available on Android &amp; iPhone</p>
+  </section>
+
+  <!-- PROBLEM + VALUE -->
+  <section class="problem">
+    <div class="container">
+      <p class="section-label">Sound Familiar?</p>
+      <h2>Running a Business From Your Personal Number is Hurting You</h2>
+      <p>Most small business owners in India start like this and it costs them trust, time, and customers.</p>
+      <ul class="pain-list">
+        <li>
+          <span class="icon">😓</span>
+          <span>Customers message at midnight and expect an instant reply, even on weekends.</span>
+        </li>
+        <li>
+          <span class="icon">📵</span>
+          <span>Sharing your personal number feels unsafe and looks unprofessional to new customers.</span>
+        </li>
+        <li>
+          <span class="icon">🔁</span>
+          <span>You type the same "Yes, we're open" reply 20 times a day instead of running your business.</span>
+        </li>
+      </ul>
+      <div class="value-bridge">
+        <strong>WhatsApp Business fixes all three, for free.</strong><br/>
+        A separate profile. Auto-replies. A business name customers can trust. Set up in 5 minutes.
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="container">
+      <p class="section-label">What You Get</p>
+      <h2>Three Things That Change How You Do Business</h2>
+      <p class="sub">No tech skills needed. Works on the phone you already have.</p>
+      <div class="benefit-cards">
+        <div class="benefit-card">
+          <div class="card-icon">🏷️</div>
+          <div>
+            <h3>A Real Business Profile</h3>
+            <p>Add your shop name, address, hours, and website. Customers see a verified business, not just a random number.</p>
+          </div>
+        </div>
+        <div class="benefit-card">
+          <div class="card-icon">🤖</div>
+          <div>
+            <h3>Auto-Replies That Work For You</h3>
+            <p>Set a greeting for new customers and an away message for after hours. Your business stays responsive 24/7, without you lifting a finger.</p>
+          </div>
+        </div>
+        <div class="benefit-card">
+          <div class="card-icon">📋</div>
+          <div>
+            <h3>A Product Catalogue in the App</h3>
+            <p>List your products or services with photos and prices. Customers browse and enquire directly on WhatsApp. No website needed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust">
+    <div class="container">
+      <p class="section-label">Why Trust It</p>
+      <h2>Millions of Indian Businesses Already Use It</h2>
+      <p class="sub">WhatsApp Business is built by Meta and used by shops just like yours.</p>
+      <div class="trust-stats">
+        <div class="stat-box">
+          <span class="stat-num">200M+</span>
+          <span class="stat-label">Businesses on WhatsApp globally</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">500M+</span>
+          <span class="stat-label">WhatsApp users in India</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Free for small businesses</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">4.4★</span>
+          <span class="stat-label">Rating on Google Play Store</span>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <p>WhatsApp Business is the <strong>#1 free business messaging app</strong> on the Play Store in India, rated 4.4★ by over 40 lakh users.</p>
+        <span class="who">Source: Google Play Store, India</span>
+      </div>
+      <div class="testimonial">
+        <p>Over <strong>5 crore small businesses</strong> across Asia use WhatsApp Business to talk to customers, share catalogues, and send updates. All for free.</p>
+        <span class="who">Source: Meta for Business</span>
+      </div>
+
+      <div class="trust-badges">
+        <div class="badge"><div class="dot"></div> Built by Meta</div>
+        <div class="badge"><div class="dot"></div> End-to-end encrypted</div>
+        <div class="badge"><div class="dot"></div> No subscription</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIMARY CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Set Up Your Free Business Profile Right Now</h2>
+      <p>It takes 5 minutes. No credit card. No tech skills. Just your phone.</p>
+      <ul class="steps-mini">
+        <li><span class="step-num">1</span> Download WhatsApp Business (free)</li>
+        <li><span class="step-num">2</span> Add your business name &amp; details</li>
+        <li><span class="step-num">3</span> Turn on auto-replies. Done</li>
+      </ul>
+      <a href="https://www.whatsapp.com/business/" target="_blank" class="btn-primary">Get WhatsApp Business Free →</a>
+      <p class="hero-note" style="margin-top:14px;">Available on Android &amp; iPhone · Completely free</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <h2>Quick Answers</h2>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggle(this)">
+          Is WhatsApp Business really free? What's the catch?
+          <span class="chevron">▾</span>
+        </button>
+        <div class="faq-a">
+          Yes, completely free to download and use. There are no monthly fees, no hidden charges. WhatsApp Business is a free app from Meta, the same company behind WhatsApp. The paid "WhatsApp Business API" is a different product for large companies. This app is for small business owners, and it costs nothing.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggle(this)">
+          Do I need a new number, or can I use my existing one?
+          <span class="chevron">▾</span>
+        </button>
+        <div class="faq-a">
+          You can use your existing phone number but once you switch it to WhatsApp Business, it can't be used on regular WhatsApp at the same time on the same phone. Many people use a second SIM for the business, or simply replace WhatsApp with WhatsApp Business on their main number. Your contacts stay the same.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggle(this)">
+          Will my customers need to do anything differently?
+          <span class="chevron">▾</span>
+        </button>
+        <div class="faq-a">
+          No. Your customers just message you on WhatsApp as they always did. On their end, they will see a small "Business Account" label next to your name. Everything else works exactly the same, except they now get your auto-replies and see your business profile.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Your Customers Are Already on WhatsApp. Meet Them There. Professionally.</h2>
+      <p>Free setup. 5 minutes. No tech skills needed.</p>
+      <a href="https://www.whatsapp.com/business/" target="_blank" class="btn-primary">Get WhatsApp Business Free →</a>
+    </div>
+  </section>
+
+  <!-- PART B: THINKING -->
+  <section class="thinking">
+    <div class="container">
+      <h2>Part B: My Thinking (5 Short Answers)</h2>
+
+      <div class="thinking-item">
+        <p class="q">Q1 · Where I spent the most time</p>
+        <p>The Hero and Problem sections. These two have to earn the user's trust in under 10 seconds on a small screen. The headline needed to match the ad exactly ("5 Minutes," "Professional") so the visitor feels continuity, not whiplash. Getting that message-match right took the most deliberate effort.</p>
+      </div>
+
+      <div class="thinking-item">
+        <p class="q">Q2 · Section I'm least confident about</p>
+        <p>The trust section. I replaced made-up testimonials with verifiable social proof: Play Store ratings and Meta's published business stats. Fabricated quotes are a shortcut that breaks trust if anyone checks. Real numbers, even if less emotional, are always safer to publish.</p>
+      </div>
+
+      <div class="thinking-item">
+        <p class="q">Q3 · First thing I'd test if conversion is poor</p>
+        <p>The hero CTA above the fold. I'd A/B test the button copy ("Get WhatsApp Business Free" vs "Set Up My Business Profile") and see if adding a secondary line like "2.3 lakh businesses signed up this month" lifts trust. Usually the fold is where cold traffic drops.</p>
+      </div>
+
+      <div class="thinking-item">
+        <p class="q">Q4 · What I intentionally left out</p>
+        <p>A lead capture form and email opt-in. Since the CTA goes directly to WhatsApp's own download page (no conversion friction needed on our side), adding a form would just be a speed bump. I also left out comparison tables and competitor mentions. Cold traffic doesn't need convincing against alternatives yet.</p>
+      </div>
+
+      <div class="thinking-item">
+        <p class="q">Q5 · Hardest skill here</p>
+        <p>Copy. Structure comes naturally from funnel logic; UX on a single-column mobile page is constrained enough to be simple. But writing copy that speaks directly to a Surat shopkeeper or a Bangalore home baker, in plain punchy English, without sounding like a government brochure took the most rethinking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      This is a concept landing page created as part of a marketing assignment. Not affiliated with Meta or WhatsApp.<br/>
+      <a href="https://www.whatsapp.com/business/" target="_blank">WhatsApp Business</a> is a free product by Meta Platforms, Inc.
+    </p>
+  </footer>
+
+  <script>
+    function toggle(btn) {
+      const answer = btn.nextElementSibling;
+      const isOpen = answer.classList.contains('visible');
+      // close all
+      document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('visible'));
+      document.querySelectorAll('.faq-q').forEach(b => b.classList.remove('open'));
+      if (!isOpen) {
+        answer.classList.add('visible');
+        btn.classList.add('open');
+      }
+    }
+  </script>
+
+</body>
+</html>
